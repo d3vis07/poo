@@ -1,0 +1,28 @@
+DUTSPay - Plataforma financiera digital UTS (Corte 3)
+
+TODOS LOS ARCHIVOS ESTAN EN ESTA CARPETA (sin subcarpetas).
+
+Archivos:
+- Main.java ............... programa principal (el que se ejecuta)
+- *.java .................. resto del código (modelo, servicios, pantallas)
+- PruebaLogica.java ....... pruebas automáticas (no son la app)
+- DUTSPay_Presentacion.pdf  presentación para entregar
+- DUTSPay_Presentacion.pptx presentación editable
+
+Cómo abrir en NetBeans:
+1. File > New Project > Java with Ant > Java Application.
+   Nombre: DUTSPay. Desmarca "Create Main Class".
+2. Abre la carpeta del proyecto nuevo (Projects > DUTSPay > Source Packages).
+3. Arrastra TODOS los .java de esta carpeta (excepto PruebaLogica.java
+   si NetBeans lo pide) dentro de Source Packages.
+4. Clic derecho en el proyecto > Properties > Run > Main Class: Main.
+5. Run (botón verde). Ingreso de prueba: admin / admin123.
+
+Subir a GitHub:
+git init
+git add .
+git commit -m "Entrega 3 - DUTSPay"
+git branch -M main
+git remote add origin https://github.com/USUARIO/REPOSITORIO.git
+git push -u origin main
+Luego agregar al profesor como colaborador: @juliansant0y0
